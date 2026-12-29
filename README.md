@@ -19,7 +19,7 @@ I'm also interested in where **quantum computing** and **AI** are taking enterpr
 > **DAM** is the platform for the **IBM Support Document Modernization** project, built in partnership with **IBM Research**.
 >
 > - 📦 [ibm-doc-review](https://github.com/ibmi-support/ibm-doc-review/)
-> - 📘 [DAM documentation](https://pages.github.ibm.com/dam-agents/docs/) *(IBM w3id sign-in required)*
+> - 📘 [DAM documentation](https://github.com/dam-agents)
 
 ## What I'm working on
 
