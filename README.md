@@ -14,6 +14,13 @@ I work on IBM i support and automation — Ansible playbooks and Qshell tooling 
 IBM i environments, maintained with the IBM i Global Support Center.
 I'm also interested in where **quantum computing** and **AI** are taking enterprise platforms.
 
+> [!IMPORTANT]
+> ### ⭐ Featured: DAM
+> **DAM** is the platform for the **IBM Support Document Modernization** project, built in partnership with **IBM Research**.
+>
+> - 📦 [ibm-doc-review](https://github.com/ibmi-support/ibm-doc-review/)
+> - 📘 [DAM documentation](https://pages.github.ibm.com/dam-agents/docs/) *(IBM w3id sign-in required)*
+
 ## What I'm working on
 
 <table>
@@ -36,7 +43,7 @@ I'm also interested in where **quantum computing** and **AI** are taking enterpr
 
 ## Toolbox
 
-`IBM i` · `Ansible` · `Qshell` · `IBM WebSphere Application Server` · `Git` · `Linux` · `Agentic AI` · [`Quantum`](https://quantum.cloud.ibm.com/) · [`Quantum Compute`](https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute) · [`Qiskit Runtime`](https://github.com/Qiskit/qiskit-ibm-runtime)
+**[`DAM`](https://github.com/ibmi-support/ibm-doc-review/)** · `IBM i` · `Ansible` · `Qshell` · `IBM WebSphere Application Server` · `Git` · `Linux` · `Agentic AI` · [`Quantum`](https://quantum.cloud.ibm.com/) · [`Quantum Compute`](https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute) · [`Qiskit Runtime`](https://github.com/Qiskit/qiskit-ibm-runtime)
 
 ## IBM Quantum
 
