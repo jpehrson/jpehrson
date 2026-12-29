@@ -10,7 +10,7 @@
 
 </div>
 
-I work on IBM i support and automation — Ansible playbooks and Qshell tooling for
+I work on IBM i support, services enhanced with AI and automation — Ansible playbooks and Qshell tooling for
 IBM i environments, maintained with the IBM i Global Support Center.
 I'm also interested in where **quantum computing** and **AI** are taking enterprise platforms.
 
