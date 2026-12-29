@@ -36,7 +36,24 @@ I'm also interested in where **quantum computing** and **AI** are taking enterpr
 
 ## Toolbox
 
-`IBM i` · `Ansible` · `Qshell` · `IBM WebSphere Application Server` · `Git` · `Linux`
+`IBM i` · `Ansible` · `Qshell` · `IBM WebSphere Application Server` · `Git` · `Linux` · `Agentic AI` · [`Quantum`](https://quantum.cloud.ibm.com/) · [`Quantum Compute`](https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute) · [`Qiskit Runtime`](https://github.com/Qiskit/qiskit-ibm-runtime)
+
+## IBM Quantum
+
+### 🚀 [Get started with IBM Quantum today!](https://quantum.cloud.ibm.com/)
+
+[IBM Quantum Platform](https://quantum.cloud.ibm.com/) puts IBM quantum computers, Qiskit documentation, tutorials, and learning resources in one place. Sign up to get 10 free minutes of execution time per month on 100+ qubit quantum processing units (QPUs).
+
+| Resource | What it is |
+|---|---|
+| [**Qiskit**](https://pypi.org/project/qiskit/) | Open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives (Sampler and Estimator). Includes a transpiler for optimizing circuits. `pip install qiskit` |
+| [**qiskit-ibm-runtime**](https://github.com/Qiskit/qiskit-ibm-runtime) | Python client for IBM Quantum Compute Service (formerly Qiskit Runtime), with optimized Sampler and Estimator primitives plus built-in error suppression and mitigation. `pip install qiskit-ibm-runtime` |
+| [**IBM Quantum Compute**](https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute) | Cloud service (formerly Qiskit Runtime Service) for running quantum computations on IBM Quantum hardware, with Job, Session, and Batch execution modes. |
+| [**Open Plan updates**](https://www.ibm.com/quantum/blog/open-plan-updates) | Free, entry-level access: up to 10 minutes of quantum runtime every 28 days, plus a one-time offer of 180 minutes for 12 months for researchers who use 20 minutes in a 12-month period. `ibm_kingston` (Heron r2) is now available to all Open Plan users. |
+
+```bash
+pip install qiskit qiskit-ibm-runtime
+```
 
 ## Connect
 
