@@ -2,10 +2,6 @@
 
 <img src="assets/banner.svg" alt="Jared Pehrson — IBM i, Quantum and AI" width="100%"/>
 
-**Senior Technical Support Professional · IBM i Global Support Center · IBM**
-<br/><br/>
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" width="140"/>
-
 ![IBM](https://img.shields.io/badge/IBM-0F62FE?style=for-the-badge&logo=ibm&logoColor=white)
 ![IBM i](https://img.shields.io/badge/IBM_i-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
 ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
