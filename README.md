@@ -14,14 +14,14 @@ I work on IBM i support and automation — Ansible playbooks and Qshell tooling 
 IBM i environments, maintained with the IBM i Global Support Center.
 I'm also interested in where **quantum computing** and **AI** are taking enterprise platforms.
 
+## What I'm working on
+
 > [!IMPORTANT]
 > ### ⭐ Featured: DAM
 > **DAM** is the platform for the **IBM Support Document Modernization** project, built in partnership with **IBM Research**.
 >
 > - 📦 [ibm-doc-review](https://github.com/ibmi-support/ibm-doc-review/)
-> - 📘 [DAM documentation](https://github.com/dam-agents)
-
-## What I'm working on
+> - 📘 [DAM documentation](https://pages.github.ibm.com/dam-agents/docs/) *(IBM w3id sign-in required)*
 
 <table>
   <tr>
@@ -36,10 +36,19 @@ I'm also interested in where **quantum computing** and **AI** are taking enterpr
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/ibmi-support/ibm-doc-review/">
+        <img src="assets/ibm-doc-review.svg" alt="ibm-doc-review"/>
+      </a>
+    </td>
+    <td width="50%"></td>
+  </tr>
 </table>
 
 - **[ibmi-igsc-ansible](https://github.com/jpehrson/ibmi-igsc-ansible)** — Ansible playbooks developed and maintained by the IBM i Global Support Center.
 - **[ibmi_websphere_management](https://github.com/jpehrson/ibmi_websphere_management)** — Qshell scripts to install, uninstall, and apply fix packs to IBM WebSphere Application Server on IBM i.
+- **[ibm-doc-review](https://github.com/ibmi-support/ibm-doc-review/)** — IBM Support Document Modernization AI Agent, part of the DAM platform built with IBM Research.
 
 ## Toolbox
 
