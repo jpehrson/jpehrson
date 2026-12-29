@@ -61,7 +61,7 @@ One especially promising direction is combining IBM i operational expertise with
 
 ## Toolbox
 
-**[`DAM`](https://github.com/ibmi-support/ibm-doc-review/)** · `IBM i` · `Ansible` · `Qshell` · `IBM WebSphere Application Server` · `Git` · `Linux` · `Agentic AI` · [`Quantum`](https://quantum.cloud.ibm.com/) · [`Quantum Compute`](https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute) · [`Qiskit Runtime`](https://github.com/Qiskit/qiskit-ibm-runtime)
+[`DAM`](https://github.com/ibmi-support/ibm-doc-review/) · `IBM i` · [`Ansible for i`](https://github.com/IBM/ansible-for-i) · `Qshell` · `IBM WebSphere Application Server` · `Git` · [`IBM Bob`](https://bob.ibm.com/) · `PASE\AIX\Linux` · [`Agentic AI Skills`](https://agentskills.io/home) · [`IBM Quantum`](https://quantum.cloud.ibm.com/) · [`IBM Quantum Compute`](https://quantum.cloud.ibm.com/docs/en/ibm-quantum-compute) · [`Qiskit Runtime`](https://github.com/Qiskit/qiskit-ibm-runtime)
 
 ## IBM Quantum
 
