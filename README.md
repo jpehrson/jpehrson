@@ -2,10 +2,8 @@
 
 <img src="assets/banner.svg" alt="Jared Pehrson — IBM i, Quantum and AI" width="100%"/>
 
-# Hi, I'm Jared Pehrson 👋
-
 **Senior Technical Support Professional · IBM i Global Support Center · IBM**
-<br/>
+<br/><br/>
 <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/IBM_logo.svg" alt="IBM" width="140"/>
 
 ![IBM](https://img.shields.io/badge/IBM-0F62FE?style=for-the-badge&logo=ibm&logoColor=white)
