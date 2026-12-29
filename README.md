@@ -10,9 +10,18 @@
 
 </div>
 
-I work on IBM i support, services enhanced with AI and automation — Ansible playbooks and Qshell tooling for
-IBM i environments, maintained with the IBM i Global Support Center.
-I'm also interested in where **quantum computing** and **AI** are taking enterprise platforms.
+My work sits at an interesting intersection of IBM i enterprise support, AI-driven automation, and emerging computing technologies.
+
+AI-enhanced IBM i Support
+Using AI agents to accelerate troubleshooting, analyze diagnostic data, modernize support documentation, and automate repetitive support workflows.
+
+Ansible and Qshell Automation
+Building reusable playbooks and scripts for IBM i configuration, monitoring, diagnostics, security validation, and system administration.
+
+Quantum Computing and Enterprise AI
+Exploring how IBM Quantum, hybrid quantum-classical computing, AI agents, and quantum-safe cryptography could influence enterprise infrastructure and operations.
+
+One especially promising direction is combining IBM i operational expertise with agentic AI, Ansible, Python and Qshell to create intelligent support workflows that move beyond identifying problems toward recommending, validating, and safely executing corrective actions.
 
 ## What I'm working on
 
