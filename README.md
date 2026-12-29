@@ -2,11 +2,11 @@
 
 <img src="assets/banner.svg" alt="Jared Pehrson — IBM i, Quantum and AI" width="100%"/>
 
-![IBM](https://img.shields.io/badge/IBM-0F62FE?style=for-the-badge&logo=ibm&logoColor=white)
-![IBM i](https://img.shields.io/badge/IBM_i-054ADA?style=for-the-badge&logo=ibm&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
-![IBM Quantum](https://img.shields.io/badge/IBM_Quantum-6929C4?style=for-the-badge&logo=ibm&logoColor=white)
-![watsonx AI](https://img.shields.io/badge/watsonx_AI-0F62FE?style=for-the-badge&logo=ibm&logoColor=white)
+[![IBM](https://img.shields.io/badge/IBM-0F62FE?style=for-the-badge&logo=ibm&logoColor=white)](https://www.ibm.com)
+[![IBM i](https://img.shields.io/badge/IBM_i-054ADA?style=for-the-badge&logo=ibm&logoColor=white)](https://www.ibm.com/products/ibm-i)
+[![Ansible for i](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)](https://github.com/IBM/ansible-for-i)
+[![IBM Quantum](https://img.shields.io/badge/IBM_Quantum-6929C4?style=for-the-badge&logo=ibm&logoColor=white)](https://www.ibm.com/quantum)
+[![watsonx AI](https://img.shields.io/badge/watsonx_AI-0F62FE?style=for-the-badge&logo=ibm&logoColor=white)](https://www.ibm.com/products/watsonx-ai)
 
 </div>
 
